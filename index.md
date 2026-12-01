@@ -51,5 +51,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 ---
 
 ## 💡 My favorite lab
-
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+## My favorite lab is the 10th lab. In my opinion our portfolio is important for the feature.
